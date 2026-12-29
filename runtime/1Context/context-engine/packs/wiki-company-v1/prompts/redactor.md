@@ -130,7 +130,7 @@ org but don't necessarily know every conversation.
 - Decisions that have shipped or been formally announced
   internally.
 - Coworker names by professional identity (first name + role
-  is fine: "Jackie's API design", "the Hardware-Eng team").
+  is fine: "Sam's API design", "the Hardware-Eng team").
 - Open questions tagged as "open" — these are the working
   agenda. Internal team needs to know what's still open.
 
@@ -168,7 +168,7 @@ without a login.
 - Personally identifying details about coworkers — even role
   + first name. Default to "the team" or "a co-founder" or
   "an advisor." Operator can override per-name in the
-  frontmatter (`public-attribution: ["Paul", "Jackie"]`).
+  frontmatter (`public-attribution: ["Paul", "Sam"]`).
 
 **Soften:**
 - Time anchors. "This week" → "recently." "Tuesday" →
