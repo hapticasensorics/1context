@@ -288,7 +288,7 @@ The viewer can then project virtual lanes and saved filters:
 ```text
 Slack #launch
 Discord design channel
-iMessage with Jackie
+iMessage with Sam
 Linear project Memory DB
 ```
 
